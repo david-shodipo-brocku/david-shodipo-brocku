@@ -101,7 +101,7 @@ Currently, I work as a **Data Analyst Intern at Ridley College**, where I build 
 - Built real-world optimization case studies in economics and finance
 
 ### 👨‍💼 Customer Service Supervisor | Wendy's
-*2018 - Present*
+*Feb 2018 - Apr 2026*
 
 - Lead and mentor teams of 10-20 employees
 - Analyze sales and inventory trends to improve operational efficiency
