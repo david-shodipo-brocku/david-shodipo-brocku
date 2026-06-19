@@ -18,6 +18,7 @@ Currently, I work as a **Data Analyst Intern at Ridley College**, where I build 
 
 - 🎓 Honours B.Sc. Data Science & Analytics (Co-op), Brock University
 - 📊 Data Analyst Intern at Ridley College
+- 🎖️ Reserve Signal Operator at 31 Signal Regiment, Canadian Armed Forces
 - 🔬 Former Optimization Algorithms Developer at Brock University
 - 🤖 Passionate about AI, Machine Learning, and Data-Driven Decision Making
 - 📈 Experienced in Power BI, SQL, Python, Statistical Analysis, and Automation
@@ -83,6 +84,13 @@ Currently, I work as a **Data Analyst Intern at Ridley College**, where I build 
 - Transform raw organizational data into decision-ready business insights
 - Integrate AI-powered solutions and workflow automation into reporting processes
 - Support students, parents, faculty, and staff through data-driven services
+
+### 🎖️ Reserve Signal Operator | Canadian Armed Forces
+*Feb 2026 - Present · Permanent Part-time*
+
+- Incoming Signal Operator at 31 Signal Regiment
+- Currently completing Basic Military Qualification (BMQ) as part of the Primary Reserve Training
+- Based in Hamilton, Ontario, Canada
 
 ### 🔬 Data Sciences Optimization Algorithms Developer | Brock University
 *May 2025 - Aug 2025*
